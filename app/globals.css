@@ -165,8 +165,9 @@ h1 em, h2 em, h3 em, .lede em, .big-line em, .price-tag em, .logo em, .date em {
 .date em { font-size: 1.25em; color: var(--accent2); }
 
 .gallery { display: grid; grid-template-columns: 1fr 120px; gap: 12px; }
-.main-photo { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 16/10; border: 3px solid var(--ink); background: #ddd; }
-.main-photo img { width: 100%; height: 100%; object-fit: cover; animation: swap .5s ease; }
+/* touch-action: pan-y lets the page scroll vertically but hands sideways swipes to the gallery. */
+.main-photo { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 16/10; border: 3px solid var(--ink); background: #ddd; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.main-photo img { width: 100%; height: 100%; object-fit: cover; animation: swap .5s ease; transition: transform .25s ease; }
 @keyframes swap { from { opacity: .3; transform: scale(1.04); } }
 .count { position: absolute; bottom: 14px; right: 14px; background: var(--ink); color: #fff; font-weight: 700; font-size: .8rem; padding: .3rem .8rem; border-radius: 999px; }
 .nav-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; font-size: 1.5rem; cursor: pointer; line-height: 1; }
