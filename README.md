@@ -9,7 +9,7 @@ Built with Next.js 15 + Neon Postgres, hosted on Vercel (same setup as the Ella 
 | URL | What it is |
 |---|---|
 | `/` | All listings |
-| `/carson`, `/annie-1`, `/annie-2`, `/kelsey` | Each friend's listing + application |
+| `/carson`, `/annie`, `/kelsey` | Each friend's listing + application |
 | `/qr/<slug>` | A printable "You've been scouted" card with a QR code to that friend's page |
 | `/admin` | Agent portal. Log in with a friend's slug (e.g. `carson`, `kelsey`) + their password, or `admin` + your password |
 | `/api/export` | CSV download of whatever offers you're allowed to see |

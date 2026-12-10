@@ -5,7 +5,7 @@ import { friends } from "./friends";
 const COOKIE = "wr_session";
 const secret = () => process.env.SESSION_SECRET || process.env.ADMIN_PASSWORD || "dev-secret-change-me";
 
-// Each friend's password lives in an env var: AGENT_PASSWORD_CARSON, AGENT_PASSWORD_ANNIE_1, ...
+// Each friend's password lives in an env var: AGENT_PASSWORD_CARSON, AGENT_PASSWORD_ANNIE, ...
 export const envKeyFor = (slug: string) => "AGENT_PASSWORD_" + slug.toUpperCase().replace(/[^A-Z0-9]/g, "_");
 
 function safeEq(a: string, b: string) {

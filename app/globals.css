@@ -75,7 +75,8 @@ h1 em, h2 em, h3 em, .lede em, .big-line em, .price-tag em, .logo em, .date em {
 .mega span:nth-child(3) { transform: translateX(calc(var(--p) * -10vw)); }
 .outline { color: transparent; -webkit-text-stroke: 2px var(--ink); }
 
-.fan { --p: 0; display: flex; justify-content: center; gap: 1.5rem; padding: 6rem 0 8rem; color: #fff; perspective: 1200px; overflow-x: clip; }
+/* Side padding leaves room for the outer cards' corners when they tilt, so overflow-x: clip never cuts them. */
+.fan { --p: 0; display: flex; justify-content: center; gap: 1.5rem; padding: 6rem clamp(4.5rem, 7vw, 6rem) 8rem; color: #fff; perspective: 1200px; overflow-x: clip; }
 .poster {
   width: min(330px, 31%); text-decoration: none; color: var(--ink); background: var(--accent); border-radius: var(--r); overflow: hidden;
   border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--accent2);
@@ -170,14 +171,15 @@ h1 em, h2 em, h3 em, .lede em, .big-line em, .price-tag em, .logo em, .date em {
 .count { position: absolute; bottom: 14px; right: 14px; background: var(--ink); color: #fff; font-weight: 700; font-size: .8rem; padding: .3rem .8rem; border-radius: 999px; }
 .nav-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--ink); background: #fff; font-size: 1.5rem; cursor: pointer; line-height: 1; }
 .prev { left: 14px; } .next { right: 14px; }
-.thumbs { display: flex; flex-direction: column; gap: 12px; }
+/* contain: size stops tall photos from stretching the column, so the thumbs always match the main photo's height. */
+.thumbs { display: flex; flex-direction: column; gap: 12px; contain: size; }
 .thumbs button { padding: 0; border: 3px solid transparent; border-radius: 14px; overflow: hidden; cursor: pointer; opacity: .6; transition: opacity .15s, transform .15s; flex: 1; min-height: 0; }
 .thumbs button.on { opacity: 1; border-color: var(--ink); transform: rotate(-3deg); }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 700px) {
   .gallery { grid-template-columns: 1fr; }
   .main-photo { aspect-ratio: 4/5; }
-  .thumbs { flex-direction: row; }
+  .thumbs { flex-direction: row; contain: none; }
   .thumbs button { aspect-ratio: 1; }
 }
 
@@ -214,6 +216,8 @@ h1 em, h2 em, h3 em, .lede em, .big-line em, .price-tag em, .logo em, .date em {
 .offer-intro h3 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 1rem; }
 .offer-intro h3 em { display: block; font-size: .45em; color: var(--accent2); }
 .offer-intro p { color: #4a4743; font-size: 1.05rem; }
+.offer-photo { width: 100%; aspect-ratio: 4/5; object-fit: cover; border: 3px solid var(--ink); border-radius: 18px; margin: 1.2rem 0; }
+@media (max-width: 860px) { .offer-photo { aspect-ratio: 16/10; } }
 .looking { background: var(--sun); border: 2px solid var(--ink); border-radius: 14px; padding: .8rem 1rem; color: var(--ink) !important; }
 .form { display: grid; gap: 1rem; }
 .form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }

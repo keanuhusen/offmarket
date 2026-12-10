@@ -52,7 +52,8 @@ export default async function Listing({ params }: { params: Promise<{ slug: stri
       <main className="wrap">
         <section className="chapter" data-scroll data-bg="#f5f5f7">
           <ChapterHead n="01" title="The listing" />
-          <div data-reveal className="reveal"><Gallery photos={f.photos} /></div>
+          {/* The first photo is already the hero above, so the gallery starts from the second. */}
+          {f.photos.length > 1 && <div data-reveal className="reveal"><Gallery photos={f.photos.slice(1)} /></div>}
           <div className="facts" data-reveal>
             {f.age > 0 && <div><span>Age</span><strong>{f.age}</strong></div>}
             <div><span>Location</span><strong>{f.location}</strong></div>
@@ -95,6 +96,8 @@ export default async function Listing({ params }: { params: Promise<{ slug: stri
             <div className="offer-intro">
               <h3>On {f.name}<em>(serious inquiries only)</em></h3>
               <p>Only {f.name} sees what you send. If {f.pronoun}&rsquo;s interested, {f.pronoun}&rsquo;ll reach out.</p>
+              {/* Same photo as the hero, so its description would just repeat: alt="" keeps screen readers from reading it twice. */}
+              <img className="offer-photo" src={f.photos[0].src} alt="" />
               <p className="looking">Looking for: <strong>{f.lookingFor}</strong></p>
             </div>
             <OfferForm slug={f.slug} name={f.name} />

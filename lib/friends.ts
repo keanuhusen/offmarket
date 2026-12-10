@@ -76,7 +76,7 @@ export const friends: Friend[] = [
     ],
   },
   {
-    slug: "annie-1", // TODO: rename once we know how to tell the Annies apart (e.g. "annie-b")
+    slug: "annie",
     name: "Annie",
     pronoun: "she",
     lookingFor: "a gentleman who can keep up",
@@ -88,10 +88,10 @@ export const friends: Friend[] = [
     accent: "#ff4f9a",
     accent2: "#ffd23f",
     photos: [
-      { src: "/friends/annie-1/1.svg", alt: "Annie, main photo" },
-      { src: "/friends/annie-1/2.svg", alt: "Annie traveling" },
-      { src: "/friends/annie-1/3.svg", alt: "Annie with friends" },
-      { src: "/friends/annie-1/4.svg", alt: "Annie doing her hobby" },
+      { src: "/friends/annie/1.svg", alt: "Annie, main photo" },
+      { src: "/friends/annie/2.svg", alt: "Annie traveling" },
+      { src: "/friends/annie/3.svg", alt: "Annie with friends" },
+      { src: "/friends/annie/4.svg", alt: "Annie doing her hobby" },
     ],
     stats: [
       { label: "Love language", value: "Words of affirmation" }, // TODO
@@ -120,55 +120,11 @@ export const friends: Friend[] = [
     ],
   },
   {
-    slug: "annie-2", // TODO: rename once we know how to tell the Annies apart
-    name: "Annie",
-    pronoun: "she",
-    lookingFor: "a gentleman with a plan",
-    mls: "WR-0003",
-    tagline: "Stunning views. Open concept. Bring your best offer.",
-    age: 0, // TODO
-    location: "Birmingham, AL", // TODO
-    height: "5'5\"", // TODO
-    accent: "#c4f135",
-    accent2: "#0f8a74",
-    photos: [
-      { src: "/friends/annie-2/1.svg", alt: "Annie, main photo" },
-      { src: "/friends/annie-2/2.svg", alt: "Annie outdoors" },
-      { src: "/friends/annie-2/3.svg", alt: "Annie with friends" },
-      { src: "/friends/annie-2/4.svg", alt: "Annie doing her hobby" },
-    ],
-    stats: [
-      { label: "Love language", value: "Acts of service" }, // TODO
-      { label: "Coffee order", value: "TODO" },
-      { label: "Comfort movie", value: "TODO" },
-      { label: "Beach or mountains", value: "Mountains" },
-    ],
-    description: [
-      "TODO: A short pitch for this Annie, from the people who know her best.",
-      "Solid foundation, great energy, and genuinely the most fun person at any table.",
-    ],
-    features: [
-      "TODO: Will hype you up before a big day",
-      "TODO: Knows every lyric",
-      "TODO: Makes friends with everyone's grandma",
-    ],
-    disclosures: [
-      "TODO: Always 7 minutes late",
-      "TODO: Cold. Always cold. Bring a jacket for her.",
-      "TODO: Will make you watch her favorite show from the beginning",
-    ],
-    dealbreakers: ["Doesn't text back", "Hates music"],
-    idealDate: "TODO: Sunset hike, then pizza.",
-    socials: [
-      { label: "Instagram", handle: "@TODO", url: "https://instagram.com/" },
-    ],
-  },
-  {
     slug: "kelsey",
     name: "Kelsey",
     pronoun: "she", // TODO: confirm
     lookingFor: "TODO: who she's hoping to meet",
-    mls: "WR-0004",
+    mls: "WR-0003",
     tagline: "Charming throughout. Rare opportunity. Schedule your showing today.",
     age: 0, // TODO
     location: "Birmingham, AL", // TODO
@@ -176,10 +132,12 @@ export const friends: Friend[] = [
     accent: "#a98bff",
     accent2: "#ff6a2b",
     photos: [
-      { src: "/friends/kelsey/1.svg", alt: "Kelsey, main photo" },
-      { src: "/friends/kelsey/2.svg", alt: "Kelsey outdoors" },
-      { src: "/friends/kelsey/3.svg", alt: "Kelsey with friends" },
-      { src: "/friends/kelsey/4.svg", alt: "Kelsey doing her hobby" },
+      { src: "/friends/kelsey/6.jpg", alt: "Kelsey smiling on a boat deck at sunset with a city skyline across the water" },
+      { src: "/friends/kelsey/1.jpg", alt: "Kelsey smiling on a rooftop with the city skyline behind her" },
+      { src: "/friends/kelsey/2.jpg", alt: "Kelsey hugging two friends in summer dresses at a garden party" },
+      { src: "/friends/kelsey/3.jpg", alt: "Kelsey and friends in matching blond wigs and fake goatees" },
+      { src: "/friends/kelsey/4.jpg", alt: "Kelsey waving and holding her Run Magic City 10K medal" },
+      { src: "/friends/kelsey/5.jpg", alt: "Kelsey and a friend smiling at a concert" },
     ],
     stats: [
       { label: "Love language", value: "TODO" },
@@ -196,7 +154,7 @@ export const friends: Friend[] = [
     dealbreakers: ["TODO", "TODO"],
     idealDate: "TODO: Her ideal first date.",
     socials: [
-      { label: "Instagram", handle: "@TODO", url: "https://instagram.com/" },
+      { label: "Instagram", handle: "@curlykels20", url: "https://instagram.com/curlykels20" },
     ],
   },
 ];
